@@ -48,7 +48,7 @@ function PublicOnly({ children }) {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/NEETVerse-2.0">
       <Routes>
         <Route path="/" element={<RootRedirect />} />
 
