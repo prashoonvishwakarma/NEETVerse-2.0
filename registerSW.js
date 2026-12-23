@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/NEETVerse-2.0/sw.js', { scope: '/NEETVerse-2.0/' })})}
